@@ -1,0 +1,6 @@
+{
+  "name": "Fluxora Studio",
+  "description": "Digital Design & Creative Technology Studio portfolio featuring human-centered digital experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
