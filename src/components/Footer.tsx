@@ -172,8 +172,17 @@ export const Footer: React.FC<FooterProps> = ({ onFilterPortfolio, onInquireServ
         </div>
 
         {/* Bottom Copyright */}
-        <div className="pt-8 text-center text-zinc-400 text-[11px]">
-          © {currentYear} Fluxora® Studio. All rights reserved.
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-center gap-3 text-zinc-400 text-[11px]">
+          <span>© {currentYear} Fluxora® Studio. All rights reserved.</span>
+          <span className="hidden sm:inline text-zinc-600" aria-hidden="true">•</span>
+          <a
+            href="https://araplhn.org/4/8ffdf22c964ef1c50ff135a125d48719"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-zinc-400 hover:text-white underline underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF3B30] rounded"
+          >
+            Sponsored Link
+          </a>
         </div>
       </div>
     </footer>
